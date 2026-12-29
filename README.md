@@ -7,6 +7,7 @@ Every question is written by [CertRamp](https://certramplearning.com) against th
 - Each exam has an interactive version on the website, where you can answer the questions and check your score.
 - Most exams also have an exam guide with the format, domain weights, a study plan and common mistakes.
 - For exam changes and retirement dates across vendors, see [Exam changes](https://certramplearning.com/exam-changes/).
+- For a new exam question every Tuesday, follow [CertRamp Learning on LinkedIn](https://www.linkedin.com/company/certramp-learning/).
 
 ## AI & Machine Learning
 
